@@ -1,0 +1,7 @@
+make_msmc_input.py --accessible 20160622.chr1.mask.fasta.gz Bmap_CADD_bestfit_B0.8_chr1_GRCh38.bed.gz --out msmc_input_YRI_LWK_chr1_B0.8.txt.gz
+20160622.chr1.mask.fasta.gz: 179,223,255 of the 248,956,422 sites of chr1:1-248956422 pass; 179,223,255 pass it and the files before it
+Bmap_CADD_bestfit_B0.8_chr1_GRCh38.bed.gz: 119,367,103 of the 248,956,422 sites of chr1:1-248956422 pass (886 intervals); 99,783,282 pass it and the files before it
+callable: 99,783,282 of the 248,956,422 sites
+written 879,002, not callable 1,169,627, two records 13,973, missing genotype or not a SNP 0, not varying 1,760 (SNPs)
+msmc_input_YRI_LWK_chr1_B0.8.txt.gz: 879,002 SNPs of 414 haplotypes; 99,780,155 callable sites up to the last SNP, 110 after it (not in the file), so 199 full batches of 500 kb
+msmc_input_YRI_LWK_chr1_B0.8.callable.bed.gz: 159,505 runs of callable positions, 99,780,265 positions

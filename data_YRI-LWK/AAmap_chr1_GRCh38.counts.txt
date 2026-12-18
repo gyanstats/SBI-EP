@@ -1,0 +1,13 @@
+Recombination map of GRCh38 chr1: AAmap.chr1.txt (Hinch et al. 2011, hg18) lifted over with hg18ToHg38.over.chain.gz, liftOver -minMatch=0.95
+made by make_recomb_map.py --map AAmap.chr1.txt --chain hg18ToHg38.over.chain.gz --liftover ./liftOver
+AAmap.chr1.txt (header: Physical_Position_Build36(hg18) Genetic_Map(cM)): 103,241 markers, 742,584 to 247,185,273 bp, 0.000 to 285.885 cM
+  lifted to chr1: 103,179
+  lifted to another chromosome or contig (dropped): 1
+  not lifted (dropped): 61
+    Deleted in new: 61
+  on the same GRCh38 position as another marker (dropped): 0
+  out of order along GRCh38, cM decreasing (dropped): 280
+  kept: 102,899 of 103,241 (99.67%)
+GRCh38 chr1: 817,341 to 248,924,451 bp, 0.000 to 285.885 cM (285.885 cM, against 285.885 in the input)
+  intervals between neighbouring kept markers whose length changed by more than 10% in the liftover: 22 of 102,898 (their rates change with their lengths; 2.798 cM in them)
+wrote /home/cr23868/Documents/SC2/Week_8_code/nn/experiments_for_paper/ep-npe/ep-mu_npe/YRI-LWK_data/AAmap_chr1_GRCh38.txt

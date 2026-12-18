@@ -98,7 +98,22 @@ You need [bcftools](https://samtools.github.io/bcftools/), Python 3 with NumPy, 
 
 ### Inputs
 
-These are downloaded, except `popinfo_YRI_LWK.txt`, which is in this folder. That file lists the 108 YRI and 99 LWK among the panel's 2,504 unrelated individuals, so the YRI trio children are left out.
+Where each input came from (some are also in this folder):
+
+| Input | Source |
+|---|---|
+| 1000 Genomes 30x phased panel, chr1, and its index | <http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV/> |
+| 1000 Genomes strict mask, chr1 (`StrictMask/20160622.chr1.mask.fasta.gz`) | <http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000_genomes_project/working/20160622_genome_mask_GRCh38/> |
+| Murphy et al.'s B-map (`CADD_bestfit.tar.gz`) | <https://github.com/sellalab/HumanLinkedSelectionMaps/tree/master/Bmaps> |
+| Hinch et al.'s recombination map (`aamap.tar.gz`) | <https://web.archive.org/web/20161226012633/http://www.well.ox.ac.uk/~anjali/AAmap/> (see below) |
+| UCSC chain files (`hg19ToHg38.over.chain.gz`, `hg18ToHg38.over.chain.gz`) | <https://hgdownload.soe.ucsc.edu/downloads.html#human> |
+| UCSC's liftOver program | <http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/> |
+
+`popinfo_YRI_LWK.txt` is in this folder. It lists the 108 YRI and 99 LWK among the panel's 2,504 unrelated individuals, so the YRI trio children are left out.
+
+The recombination map's original page (`http://www.well.ox.ac.uk/~anjali/AAmap/`) no longer works, and the map isn't available anywhere else. So we downloaded it from the Wayback Machine's copy of that page, linked in the table above. Download `aamap.tar.gz` there, unpack it with `tar -xzf aamap.tar.gz`, and put `AAmap.chr1.txt` in this folder.
+
+The other inputs can be downloaded with these commands:
 
 ```bash
 # The 1000 Genomes 30x phased panel, chr1 (2.4 GB), and its index
@@ -118,8 +133,6 @@ wget https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.ch
 wget https://hgdownload.soe.ucsc.edu/goldenPath/hg18/liftOver/hg18ToHg38.over.chain.gz
 wget https://hgdownload.soe.ucsc.edu/admin/exe/linux.x86_64/liftOver && chmod +x liftOver
 ```
-
-Hinch et al.'s African-American recombination map (on hg18) comes from <https://www.well.ox.ac.uk/~anjali/AAmap/>. Download `aamap.tar.gz`, unpack it with `tar -xzf aamap.tar.gz`, and put `AAmap.chr1.txt` in this folder.
 
 ### Steps
 
